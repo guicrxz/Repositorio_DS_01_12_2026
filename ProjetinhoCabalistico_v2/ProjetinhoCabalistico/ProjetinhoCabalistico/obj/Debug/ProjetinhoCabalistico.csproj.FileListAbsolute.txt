@@ -1,0 +1,12 @@
+C:\Users\Lab\source\repos\ProjetinhoCabalistico\ProjetinhoCabalistico\bin\Debug\ProjetinhoCabalistico.exe.config
+C:\Users\Lab\source\repos\ProjetinhoCabalistico\ProjetinhoCabalistico\bin\Debug\ProjetinhoCabalistico.exe
+C:\Users\Lab\source\repos\ProjetinhoCabalistico\ProjetinhoCabalistico\bin\Debug\ProjetinhoCabalistico.pdb
+C:\Users\Lab\source\repos\ProjetinhoCabalistico\ProjetinhoCabalistico\obj\Debug\ProjetinhoCabalistico.csproj.AssemblyReference.cache
+C:\Users\Lab\source\repos\ProjetinhoCabalistico\ProjetinhoCabalistico\obj\Debug\ProjetinhoCabalistico.FormLogin.resources
+C:\Users\Lab\source\repos\ProjetinhoCabalistico\ProjetinhoCabalistico\obj\Debug\ProjetinhoCabalistico.Properties.Resources.resources
+C:\Users\Lab\source\repos\ProjetinhoCabalistico\ProjetinhoCabalistico\obj\Debug\ProjetinhoCabalistico.csproj.GenerateResource.cache
+C:\Users\Lab\source\repos\ProjetinhoCabalistico\ProjetinhoCabalistico\obj\Debug\ProjetinhoCabalistico.csproj.CoreCompileInputs.cache
+C:\Users\Lab\source\repos\ProjetinhoCabalistico\ProjetinhoCabalistico\obj\Debug\ProjetinhoCabalistico.exe
+C:\Users\Lab\source\repos\ProjetinhoCabalistico\ProjetinhoCabalistico\obj\Debug\ProjetinhoCabalistico.pdb
+C:\Users\Lab\source\repos\ProjetinhoCabalistico\ProjetinhoCabalistico\obj\Debug\ProjetinhoCabalistico.exe.config
+C:\Users\Lab\source\repos\ProjetinhoCabalistico\ProjetinhoCabalistico\obj\Debug\ProjetinhoCabalistico.FormPrincipal.resources
